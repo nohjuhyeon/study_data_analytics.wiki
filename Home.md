@@ -1,5 +1,4 @@
 Study Data Analytics
 
-# 1. Pandas
-
-# 2. Visualization
+# [Pandas](https://github.com/nohjuhyeon/study_data_analytics/wiki/Pandas)
+# Visualization
