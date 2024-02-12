@@ -125,6 +125,8 @@
 |--|--|--|
 |df_temp.loc[df_temp[‘나이']>=30]|boolean indexing 방식 필터링||
 |df_temp.query(“나이 >= 30”)|query 필터링||
+|df_temp.sort_values(by='column_name',ascending=True)|column_name 기준으로 오름차순|ascending=False일 경우 내림차순|
+|series_name.apply(function_name)|특정 데이터에 함수를 적용할 때 사용||
 </details>
 
 ## 데이터 전처리
