@@ -100,7 +100,7 @@
 ### Line Plot
 * 데이터의 변화를 선으로 표현한 그래프
 * 시간, 순서 또는 다른 연속적인 변수에 따른 데이터의 변화를 보여줌 
-* 
+* linePlot
 
 <details>
 <summary></summary>
