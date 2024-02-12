@@ -52,7 +52,7 @@
 |sns.scatterplot(data=data_name, x='continual_name1',y='continual_name2', hue='category_name1', size = 'category_name2')|산점도 그래프 작성|hue,size를 통해 범주형 데이터의 분포도 확인 가능|
 |sns.lmplot(data=data_name,x='continaul_name1',y='continual_name2', hue='category_name1', scatter=False)|산점도와 회귀직선을 보여주는 그래프 작성|scatter=False를 통해 산점도 삭제 가능|
 |sns.jointplot(data=data_name,x='continaul_name1',y='continual_name2', hue='category_name1')|산점도와 히스토그램을 보여주는 그래프 작성||
-|sns.pairplot(data=data_name,\[['column1', 'column2', 'column3', 'column4', 'column5']])|column간의 상관관계를 보여주는 그래프 작성||
+|sns.pairplot(data=data_name)|column간의 상관관계를 보여주는 그래프 작성||
 </details>
 
 
