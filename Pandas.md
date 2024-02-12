@@ -145,14 +145,15 @@
 
 * 이상치 : 다른 데이터와 동떨어진 값으로, 데이터 분석에 부정적인 영향을 미칠 수 있음
 
-<details>
+<details open>
 <summary>boxplot으로 확인하기</summary>
 
 |code|설명|비고|
 |--|--|--|
 |sns.boxplot(data=’data_frame_name’)|boxplot에서 벗어난 위치에 있는 점들로 이상치 확인||
 </details>
-<details>
+
+<details open>
 <summary>사분위수 범위로 확인하기</summary>
 
 |이름|설명|비고|
