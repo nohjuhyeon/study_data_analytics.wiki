@@ -21,6 +21,7 @@
 |series_name.index|index  출력||
 |series_name.values|values 출력||
 |series_name.dtype|series 값들의 data type 출력||
+|series_name.astype()|series의 data type 변경||
 </details>
 
 ## DataFrame 
@@ -125,7 +126,6 @@
 |--|--|--|
 |df_temp.loc[df_temp[‘나이']>=30]|boolean indexing 방식 필터링||
 |df_temp.query(“나이 >= 30”)|query 필터링||
-|df_temp.sort_values(by='column_name',ascending=True)|column_name 기준으로 오름차순|ascending=False일 경우 내림차순|
 |series_name.apply(function_name)|특정 데이터에 함수를 적용할 때 사용||
 |column_name.str.startswith('')|특정 문자로 시작하는 값을 찾을 때 사용||
 |column_name.str.contains('')|특정 문자가 포함된 값을 찾을 때 사용||
