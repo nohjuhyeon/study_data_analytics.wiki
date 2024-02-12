@@ -47,6 +47,9 @@
 |sns.histplot(data=data_name, x='column_name',kde=True)|히스토그램 그래프 작성|kde=True 시 밀도 추정 곡선을 추가 가능|
 |sns.boxplot(data=data_name, x='column_name')|boxplot 그래프 작성||
 |sns.countplot(data=data_name, x= 'column_name')|countplot 그래프 작성|order : order에 지정된 리스트의 순서로 표시 <br>hue : 각 범주 A 내에서 범주 B에 따라 다른 막대 그래프가 표시|
+|sns.barplot(data=data_name, x="category_name", y="continual_name", estimator=estimator_param, order='index_list')|막대그래프 작성|estimator에 원하는 집계 방식 선택 가능<br>order를 통해 원하는 순서로 표시 가능|
+|sns.lineplot(data=data_name, x="category_name", y="continual_name", estimator=estimator_param, order='index_list')|선그래프 작성|estimator에 원하는 집계 방식 선택 가능<br>order를 통해 원하는 순서로 표시 가능|
+|sns.scatterplot(data=data_name, x='continual_name1',y='continual_name2', hue='category_name1', size = 'category_name2')|산점도 그래프 작성|hue,size를 통해 범주형 데이터의 분포도 확인 가능|
 </details>
 
 
