@@ -187,6 +187,7 @@
 
 <details>
 <summary>codes</summary>
+
 |code|설명|비고|
 |--|--|--|
 |pd.cut(x=’series_name’,bins = range, labels = index_names)|||
