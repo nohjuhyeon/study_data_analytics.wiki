@@ -187,7 +187,6 @@
 
 <details>
 <summary>codes</summary>
-
 |code|설명|비고|
 |--|--|--|
 |pd.cut(x=’series_name’,bins = range, labels = index_names)|||
@@ -204,6 +203,5 @@
 
 |code|설명|비고|
 |--|--|--|
-
 |pd.concat(objs=[data_name1,data_name2,data_name3])|데이터 병합||
 </details>
